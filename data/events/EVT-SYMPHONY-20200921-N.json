@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20200921-N",
+  "seriesId": "SER-SYMPHONY",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2020",
+  "startDate": "2020-09-21",
+  "endDate": "2020-09-21",
+  "year": 2020,
+  "performanceType": "夜公演",
+  "startTime": null,
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "サントリーホール",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "夜公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "日程確認済み",
+  "sourceUrl": null,
+  "notes": "日程のみ。曲目は未登録。",
+  "recordUnit": "performance",
+  "setlistScope": "none",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2020"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2020"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2020"
+    }
+  }
+}
